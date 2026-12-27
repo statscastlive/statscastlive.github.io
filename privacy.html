@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Privacy — StatsCast Live</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body><header><div class="bar"><a class="brand" href="index.html">StatsCast <span class="lv">Live</span></a><nav><a href="index.html">Home</a><a href="commands.html">Commands</a><a href="manual.html">Manual</a><a href="privacy.html" class="on">Privacy</a><a href="terms.html">Terms</a><a href="legal.html">Legal</a></nav><span class="lang"><a href="privacy.html" class="on">EN</a><a href="pt/privacy.html" class="">PT</a></span></div></header><div class="prose wrap">
+<h1>Privacy</h1>
+<p class="updated">StatsCast Live — Discord bot and OBS overlay</p>
+<p>StatsCast Live is run by Rafa Clash. The bot and the overlay are hosted on a Contabo VPS in Germany.
+This page explains what the bot stores and why. We keep data to a minimum and never sell it.</p>
+
+<h2>What we store</h2>
+<ul class="clean">
+<li><b>Discord identifiers</b> — your Discord user ID and the server (guild) IDs where the bot is used.</li>
+<li><b>Plan status</b> — your plan, its source (Patreon or manual), its expiry, and your free-trial dates.
+<b>No payment data</b> is stored: payments are handled entirely by Patreon and the bot never sees card
+details.</li>
+<li><b>Caster profile and applications</b> — display name, 2-letter country, the links you provide, your
+village tags/names/Town Hall level, and, for <code>/sc_apply</code>, your application notes plus the
+decision, reason and who decided.</li>
+<li><b>Tournament data</b> — teams, clan tags, scheduled matches and banners; a usage log of each
+scoreboard started (which caster, which clans, when); who will stream each match; a log of the DMs sent to
+followers; and the text of the tournament-bot message that created a match.</li>
+<li><b>Overlay settings</b> — your look, colors, fonts, your private overlay link (token) and creator code,
+and any logo, background image or mask you upload.</li>
+<li><b>Last state of each war</b> — stars, destruction and attacks, which <b>includes the in-game player
+names</b> shown on the scoreboard (from the official Clash of Clans API).</li>
+<li><b>Language preference</b> and the teams you follow.</li>
+<li><b>Technical service logs</b>, which may contain Discord IDs.</li>
+</ul>
+
+<h2>Clash of Clans, Discord and Patreon</h2>
+<p>War and clan data comes from the <b>official Clash of Clans API</b>. The bot reads Discord only to
+operate (slash commands and panels). To detect tournament matches, it reads messages <b>only from other
+bots</b> and <b>only in the channel an organizer configured</b> for that — it ignores human messages and
+its own. Subscriptions are managed on Patreon.</p>
+
+<h2>Images and the overlay</h2>
+<p>Logos, background images, masks and match banners you upload are stored on the server, addressed by a
+content hash, and served to your OBS overlay. <b>The overlay web server does not log the IP addresses of
+visitors.</b></p>
+
+<h2>This website</h2>
+<p>This site is hosted on <b>GitHub Pages</b>. GitHub may record visitors' IP addresses for security, as
+described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>. The site
+itself uses <b>no cookies and no analytics</b>.</p>
+
+<h2>Retention and deletion</h2>
+<p>Data is <b>not</b> deleted automatically when a plan ends or when the bot leaves a server — it stays
+until it is removed in the bot or on request. Removing a caster deletes that caster's record and their
+team-follow entries. You can request deletion of your data (GDPR right to erasure) through our support
+server or by email; we will remove it.</p>
+<p><b>Backups</b> cover <b>only the databases</b>: daily backups kept about 7 days and weekly backups kept
+about 4 weeks on the server, plus a copy on the operator's computer (last 8 days). Deleted data disappears
+from backups as they expire. <b>Uploaded images are not included in backups.</b></p>
+
+<h2>Your rights</h2>
+<p>Under the GDPR you can ask for access, correction or deletion of your data, object to processing, and
+lodge a complaint with your data protection authority (in France, the CNIL). Contact us on the
+<a href="https://discord.gg/eDG7XbjCK2" target="_blank" rel="noopener">support server</a> or by email at <a href="mailto:statscastlive_40@hotmail.com">statscastlive_40@hotmail.com</a>.</p>
+</div><footer><div class="wrap"><div class="flinks"><a href="https://discord.com/oauth2/authorize?client_id=1565787598280986754" target=_blank rel=noopener>Add to Discord</a><a href="https://discord.gg/eDG7XbjCK2" target=_blank rel=noopener>Support server</a><a href="https://www.patreon.com/c/statscastlive/membership" target=_blank rel=noopener>Patreon</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="legal.html">Legal</a></div><p class="made">Made with ❤️ by Rafa Clash</p><p class="fcp">This content is unofficial and is not endorsed by Supercell. For more information see Supercell's Fan Content Policy: <a href="https://supercell.com/en/fan-content-policy/" target="_blank" rel="noopener">https://supercell.com/en/fan-content-policy/</a></p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
